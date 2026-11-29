@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600&family=Kalam:wght@400;500;600;700&display=swap');
+<img src="frame-art%20jpg.jpeg" alt="Frame Art" onclick="openImage(this)"@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600&family=Kalam:wght@400;500;600;700&display=swap');
 
 /* Basic Settings */
 * {
@@ -10,8 +10,7 @@
 body {
     font-family: Arial, sans-serif;
     min-height: 100vh;
-    background-image: url("image/craft-background.png");
-    background-size: cover;
+background-image: url("craft-background.png");    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
