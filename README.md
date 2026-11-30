@@ -1,7 +1,6 @@
 # 🎨 The Craft Corner
+![The Craft Corner Website](https://github.com/pranjalithakre63/The-Craft-Corner/blob/main/Screenshot%202026-11-30%20212546.png?raw=true)
 ### Website Preview
-
-![The Craft Corner Website](https://github.com/pranjalithakre63/The-Craft-Corner/raw/main/screenshot%202026-11-30%20212546.png)
 
 ### Creativity Begins with Little Things!
 
