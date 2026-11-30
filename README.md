@@ -1,7 +1,7 @@
 # 🎨 The Craft Corner
 ### Website Preview
 
-![The Craft Corner Website](screenshot 2026-11-30 212546.png)
+![The Craft Corner Website](screenshot%202026-11-30%20212546.png)
 
 ### Creativity Begins with Little Things!
 
